@@ -1,43 +1,88 @@
-# PRODIGY_WD_04
+ # 🌐 Personal Portfolio Website
 
-## Personal Portfolio Website
+## Task-04 | Prodigy InfoTech Web Development Internship
 
-A responsive personal portfolio website built using HTML, CSS, and JavaScript.
+A modern, responsive, and interactive Personal Portfolio Website developed using HTML, CSS, and JavaScript. This portfolio showcases my skills, projects, education, and contact information in a professional and user-friendly format.
 
-### Features
+---
 
-- Home Section
-- About Me Section
-- Skills Showcase
-- Projects Section
-- Contact Information
-- Responsive Design
-- Clean and Modern UI
+## 🚀 Features
 
-### Technologies Used
+* 🏠 Home Section
+* 👩‍💻 About Me Section
+* 🛠️ Skills Showcase
+* 📂 Projects Section
+* 🎓 Education Section
+* 📞 Contact Information
+* 📱 Fully Responsive Design
+* ✨ Clean and Modern User Interface
 
-- HTML5
-- CSS3
-- JavaScript
+---
 
-### Project Structure
+##  Technologies Used
 
-```
+* HTML5
+* CSS3
+* JavaScript (ES6)
+
+---
+
+## Project Structure
+
+```text
 PRODIGY_WD_04
 │
 ├── index.html
 ├── style.css
-└── script.js
+├── script.js
+└── README.md
 ```
 
-### Purpose
+---
 
-This project was created as part of the Prodigy InfoTech Web Development Internship program. It showcases personal information, technical skills, projects, and contact details in a professional portfolio format.
+## 🎯 Project Objective
 
-### Author
+The objective of this project is to create a professional portfolio website that:
 
-Akanksha Meena
+* Highlights personal and professional information
+* Showcases technical skills and projects
+* Provides easy access to contact details
+* Demonstrates frontend web development skills
+* Creates a strong online presence
 
-### Internship
+---
 
-Prodigy InfoTech - Web Development Internship
+## 🌐 Live Demo
+
+https://prodigy-wd-04-lac.vercel.app/
+
+---
+
+## 💻 GitHub Repository
+
+https://github.com/AkankshaTech77/PRODIGY_WD_04
+
+---
+
+## ✨ Key Learning Outcomes
+
+* Responsive Web Design
+* Frontend Development
+* UI/UX Design Principles
+* JavaScript Interactivity
+* Portfolio Development
+* Project Presentation Skills
+
+---
+
+##  Author
+
+**Akanksha Meena**
+
+Web Development Intern at **Prodigy InfoTech**
+
+---
+
+## 📌 Internship Program
+
+This project was developed as part of the **Prodigy InfoTech Web Development Internship Program** to enhance practical web development skills through real-world projects.
